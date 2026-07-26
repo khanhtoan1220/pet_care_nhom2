@@ -1,0 +1,100 @@
+/* =========================
+   FOOTER (Đã tối ưu & chống lệch)
+========================= */
+
+.footer {
+    background: #43A047;
+    color: #ffffff;
+    margin-top: 40px;
+    padding-top: 20px;
+    font-size: 14px;
+}
+
+.footer-logo {
+    width: 130px;
+}
+
+.footer-title {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #ffffff;
+    text-align: left; /* Đảm bảo tiêu đề luôn căn trái */
+}
+
+.footer-text {
+    line-height: 1.5;
+    font-size: 13px;
+    margin-bottom: 8px;
+    opacity: 0.9;
+}
+
+/* Ép danh sách căn thẳng hàng lề trái tuyệt đối */
+.footer-list {
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    text-align: left !important;
+}
+
+.footer-list li {
+    margin-bottom: 8px;
+}
+
+.footer-list a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: all 0.2s ease-in-out;
+    display: inline-block;
+}
+
+.footer-list a:hover {
+    color: #FFE082;
+}
+
+/* Phần thông tin liên hệ */
+.footer-contact-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+.footer-divider {
+    opacity: 0.2;
+    margin: 15px 0 10px 0;
+    border-color: #ffffff;
+}
+
+/* Icon mạng xã hội */
+.social-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.social-icon {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #43A047;
+    font-size: 14px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icon:hover {
+    background: #FFE082;
+    color: #2E7D32;
+    transform: translateY(-2px);
+}
+
+.copyright-text {
+    font-size: 12px;
+    opacity: 0.8;
+}

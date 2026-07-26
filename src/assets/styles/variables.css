@@ -1,0 +1,35 @@
+/* src/assets/styles/variables.css */
+:root {
+  /* Primary - Xanh lá chủ đạo */
+  --color-primary: #4caf50;
+  --color-primary-hover: #43a047;
+  --color-primary-light: #e8f5e9;
+
+  /* Secondary - Vàng cam năng động */
+  --color-secondary: #ffb703;
+  --color-secondary-hover: #fb8500;
+  --color-secondary-light: #fff8e1;
+
+  /* Accent - Cam đào điểm nhấn (Badge, Giảm giá, Favorite) */
+  --color-accent: #ff6b6b;
+  --color-accent-hover: #ee5253;
+
+  /* Neutral & Background */
+  --color-background: #fffdf8;
+  --color-white: #ffffff;
+  --color-card-bg: #ffffff;
+  --color-border: #e0e0e0;
+
+  /* Text colors */
+  --color-text: #333333;
+  --color-text-muted: #777777;
+  --color-gray: #777777;
+
+  /* UI Specs */
+  --border-radius: 16px;
+  --border-radius-sm: 8px;
+  --border-radius-lg: 24px;
+  --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  --box-shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.1);
+  --transition: all 0.3s ease;
+}
