@@ -15,7 +15,7 @@ const chunkArray = (array, chunkSize) => {
 };
 
 function Testimonials() {
-  const { data: testimonials, loading, error } = useFetch(reviewApi.getAll);
+  const { data: testimonials, loading, error } = useFetch(reviewApi.getTestimonials);
 
   if (loading || error || !testimonials || testimonials.length === 0) return null;
 

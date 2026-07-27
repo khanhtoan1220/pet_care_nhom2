@@ -14,13 +14,8 @@ import serviceApi from "../../services/serviceApi";
 // ======================
 
 function FeaturedServices() {
-
   // Lấy danh sách dịch vụ
-  const {
-    data: services,
-    loading,
-    error,
-  } = useFetch(serviceApi.getAll);
+  const { data: services, loading, error } = useFetch(serviceApi.getAll);
 
   // Đang tải
   if (loading) {
@@ -47,36 +42,22 @@ function FeaturedServices() {
 
   return (
     <section className="py-5">
-
       <Container>
-
-        <h2 className="text-center fw-bold mb-2">
-          Dịch vụ nổi bật
-        </h2>
+        <h2 className="text-center fw-bold mb-2">Dịch vụ nổi bật</h2>
 
         <p className="text-center text-muted mb-5">
           Những dịch vụ được khách hàng lựa chọn nhiều nhất
         </p>
 
         <Row className="g-4">
-
           {featuredServices.map((service) => (
-
             /* lg={3} giúp chia 12 cột thành 4 phần bằng nhau (12/3 = 4 card/hàng) */
-            <Col
-              key={service.id}
-              lg={3}
-              md={6}
-            >
+            <Col key={service.id} lg={3} md={6}>
               <ServiceCard service={service} />
             </Col>
-
           ))}
-
         </Row>
-
       </Container>
-
     </section>
   );
 }

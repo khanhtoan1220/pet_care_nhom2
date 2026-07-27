@@ -20,10 +20,10 @@
       "isFeatured": true,
       "isPopular": true,
       "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/YellowLabradorLooking_new.jpg/500px-YellowLabradorLooking_new.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Dog_Breeds.jpg/500px-Dog_Breeds.jpg"
+        "/images/services/tam1.jpg",
+        "/images/services/tam2.jpg"
       ],
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/YellowLabradorLooking_new.jpg/500px-YellowLabradorLooking_new.jpg",
+      "thumbnail": "/images/services/tam3.jpg",
       "tags": ["tắm", "vệ sinh", "chó"],
       "isActive": true,
       "createdAt": "2024-01-10T08:00:00Z"
@@ -48,10 +48,10 @@
       "isFeatured": true,
       "isPopular": true,
       "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Grooming_Poodle.jpg/500px-Grooming_Poodle.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Dog_Breeds.jpg/500px-Dog_Breeds.jpg"
+        "/images/services/catlong1.jpg",
+        "/images/services/catlong2.jpg"
       ],
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Grooming_Poodle.jpg/500px-Grooming_Poodle.jpg",
+      "thumbnail": "/images/services/catlong3.webp",
       "tags": ["cắt lông", "tỉa lông", "chó", "grooming"],
       "isActive": true,
       "createdAt": "2024-01-10T08:00:00Z"
@@ -76,10 +76,10 @@
       "isFeatured": true,
       "isPopular": false,
       "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Cat_November_2010-1a.jpg/500px-Cat_November_2010-1a.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Kittyply_edit1.jpg/500px-Kittyply_edit1.jpg"
+        "/images/services/tammeo1.jpg",
+        "/images/services/tammeo2.jpg"
       ],
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Cat_November_2010-1a.jpg/500px-Cat_November_2010-1a.jpg",
+      "thumbnail": "/images/services/tammeo.jpg",
       "tags": ["tắm", "vệ sinh", "mèo"],
       "isActive": true,
       "createdAt": "2024-01-11T08:00:00Z"
@@ -104,10 +104,10 @@
       "isFeatured": false,
       "isPopular": false,
       "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Kittyply_edit1.jpg/500px-Kittyply_edit1.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Cat_poster_1.jpg/500px-Cat_poster_1.jpg"
+        "/images/services/longmeo1.jpg",
+        "/images/services/longmeo2.jpg"
       ],
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Kittyply_edit1.jpg/500px-Kittyply_edit1.jpg",
+      "thumbnail": "/images/services/longmeo.jpg",
       "tags": ["cắt lông", "mèo", "lông dài"],
       "isActive": true,
       "createdAt": "2024-01-11T08:00:00Z"
@@ -132,10 +132,10 @@
       "isFeatured": true,
       "isPopular": true,
       "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Collage_of_Nine_Dogs.jpg/500px-Collage_of_Nine_Dogs.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Cat_03.jpg/500px-Cat_03.jpg"
+        "/images/services/kham1.jpeg",
+        "/images/services/kham2.jpg"
       ],
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Collage_of_Nine_Dogs.jpg/500px-Collage_of_Nine_Dogs.jpg",
+      "thumbnail": "/images/services/kham3.jpg",
       "tags": ["khám sức khỏe", "bác sĩ thú y", "định kỳ"],
       "isActive": true,
       "createdAt": "2024-01-12T08:00:00Z"
@@ -160,10 +160,10 @@
       "isFeatured": true,
       "isPopular": true,
       "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Collage_of_Nine_Dogs.jpg/500px-Collage_of_Nine_Dogs.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Cat_poster_1.jpg/500px-Cat_poster_1.jpg"
+        "/images/services/tiem1.jpg",
+        "/images/services/tiem2.webp"
       ],
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Collage_of_Nine_Dogs.jpg/500px-Collage_of_Nine_Dogs.jpg",
+      "thumbnail": "/images/services/tiem3.jpeg",
       "tags": ["tiêm phòng", "vaccine", "phòng bệnh"],
       "isActive": true,
       "createdAt": "2024-01-12T08:00:00Z"
@@ -188,10 +188,10 @@
       "isFeatured": true,
       "isPopular": false,
       "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/YellowLabradorLooking_new.jpg/500px-YellowLabradorLooking_new.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Cat_November_2010-1a.jpg/500px-Cat_November_2010-1a.jpg"
+        "/images/services/khachsan1.jpg",
+        "/images/services/khachsan2.jpg"
       ],
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/YellowLabradorLooking_new.jpg/500px-YellowLabradorLooking_new.jpg",
+      "thumbnail": "/images/services/khachsan3.jpg",
       "tags": ["khách sạn", "lưu trú", "chăm sóc", "theo ngày"],
       "isActive": true,
       "createdAt": "2024-01-13T08:00:00Z"
@@ -216,10 +216,10 @@
       "isFeatured": false,
       "isPopular": false,
       "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Dog_Breeds.jpg/500px-Dog_Breeds.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/YellowLabradorLooking_new.jpg/500px-YellowLabradorLooking_new.jpg"
+        "/images/services/huanluyen1.jpg",
+        "/images/services/huanluyen2.jpg"
       ],
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Dog_Breeds.jpg/500px-Dog_Breeds.jpg",
+      "thumbnail": "/images/services/huanluyen3.jpg",
       "tags": ["huấn luyện", "obedience", "chó con", "cơ bản"],
       "isActive": true,
       "createdAt": "2024-01-14T08:00:00Z"
@@ -244,10 +244,10 @@
       "isFeatured": false,
       "isPopular": true,
       "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Cat_03.jpg/500px-Cat_03.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Collage_of_Nine_Dogs.jpg/500px-Collage_of_Nine_Dogs.jpg"
+        "/images/services/taygiun1.png",
+        "/images/services/taygiun2.jpg"
       ],
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Cat_03.jpg/500px-Cat_03.jpg",
+      "thumbnail": "/images/services/taygiun3.jpg",
       "tags": ["tẩy giun", "ký sinh trùng", "phòng bệnh"],
       "isActive": true,
       "createdAt": "2024-01-14T08:00:00Z"
@@ -272,10 +272,10 @@
       "isFeatured": true,
       "isPopular": false,
       "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Grooming_Poodle.jpg/500px-Grooming_Poodle.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/YellowLabradorLooking_new.jpg/500px-YellowLabradorLooking_new.jpg"
+        "/images/services/spa1.png",
+        "/images/services/spa2.jpg"
       ],
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Grooming_Poodle.jpg/500px-Grooming_Poodle.jpg",
+      "thumbnail": "/images/services/spa3.jpg",
       "tags": ["spa", "cao cấp", "chó", "massage", "dưỡng lông"],
       "isActive": true,
       "createdAt": "2024-01-15T08:00:00Z"
@@ -300,10 +300,10 @@
       "isFeatured": false,
       "isPopular": false,
       "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Collage_of_Nine_Dogs.jpg/500px-Collage_of_Nine_Dogs.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Cat_poster_1.jpg/500px-Cat_poster_1.jpg"
+        "/images/services/rangmieng1.jpg",
+        "/images/services/rangmieng2.jpg"
       ],
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Collage_of_Nine_Dogs.jpg/500px-Collage_of_Nine_Dogs.jpg",
+      "thumbnail": "/images/services/rangmieng3.png",
       "tags": ["răng miệng", "cao răng", "vệ sinh", "nha khoa"],
       "isActive": true,
       "createdAt": "2024-01-15T08:00:00Z"
@@ -328,10 +328,10 @@
       "isFeatured": false,
       "isPopular": true,
       "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Cat_November_2010-1a.jpg/500px-Cat_November_2010-1a.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Dog_Breeds.jpg/500px-Dog_Breeds.jpg"
+        "/images/services/cutmong1.jpg",
+        "/images/services/cutmong2.jpg"
       ],
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Cat_November_2010-1a.jpg/500px-Cat_November_2010-1a.jpg",
+      "thumbnail": "/images/services/cutmong3.webp",
       "tags": ["cắt móng", "vệ sinh tai", "nhanh", "walk-in"],
       "isActive": true,
       "createdAt": "2024-01-16T08:00:00Z"
@@ -356,10 +356,10 @@
       "isFeatured": true,
       "isPopular": false,
       "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Grooming_Poodle.jpg/500px-Grooming_Poodle.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Cat_03.jpg/500px-Cat_03.jpg"
+        "/images/services/vip1.jpg",
+        "/images/services/vip2.jpg"
       ],
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Grooming_Poodle.jpg/500px-Grooming_Poodle.jpg",
+      "thumbnail": "/images/services/vip3.jpg",
       "tags": ["VIP", "combo", "toàn diện", "cao cấp", "tiết kiệm"],
       "isActive": true,
       "createdAt": "2024-01-16T08:00:00Z"
@@ -384,10 +384,10 @@
       "isFeatured": false,
       "isPopular": false,
       "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Dog_Breeds.jpg/500px-Dog_Breeds.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/YellowLabradorLooking_new.jpg/500px-YellowLabradorLooking_new.jpg"
+        "/images/services/huanluyen1.jpg",
+        "/images/services/huanluyen2.jpg"
       ],
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Dog_Breeds.jpg/500px-Dog_Breeds.jpg",
+      "thumbnail": "/images/services/huanluyen3.jpg",
       "tags": ["huấn luyện", "nâng cao", "nghiệp vụ", "bảo vệ"],
       "isActive": true,
       "createdAt": "2024-01-17T08:00:00Z"
@@ -412,10 +412,10 @@
       "isFeatured": false,
       "isPopular": false,
       "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Cat_poster_1.jpg/500px-Cat_poster_1.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Collage_of_Nine_Dogs.jpg/500px-Collage_of_Nine_Dogs.jpg"
+        "/images/services/spa1.png",
+        "/images/services/spa2.jpg"
       ],
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Cat_poster_1.jpg/500px-Cat_poster_1.jpg",
+      "thumbnail": "/images/services/spa3.jpg",
       "tags": ["tại nhà", "home service", "chăm sóc", "tiện lợi"],
       "isActive": true,
       "createdAt": "2024-01-17T08:00:00Z"
@@ -453,11 +453,11 @@
       "serviceIds": ["1","2","3","4","5","6","7","8","9","10","11","12","13"],
       "employeeIds": ["1","2","3","4"],
       "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/YellowLabradorLooking_new.jpg/500px-YellowLabradorLooking_new.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Grooming_Poodle.jpg/500px-Grooming_Poodle.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Cat_November_2010-1a.jpg/500px-Cat_November_2010-1a.jpg"
+        "/images/branches/caugiay1.jpg",
+        "/images/branches/caugiay2.jpg",
+        "/images/branches/caugiay3.jpg"
       ],
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/YellowLabradorLooking_new.jpg/500px-YellowLabradorLooking_new.jpg",
+      "thumbnail": "/images/branches/caugiay3.jpg",
       "rating": 4.8,
       "reviewCount": 324,
       "isActive": true,
@@ -480,10 +480,10 @@
       "serviceIds": ["1","2","3","5","6","9","11","12"],
       "employeeIds": ["5","6","7"],
       "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Cat_03.jpg/500px-Cat_03.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Collage_of_Nine_Dogs.jpg/500px-Collage_of_Nine_Dogs.jpg"
+        "/images/branches/dongda1.jpg",
+        "/images/branches/dongda2.jpg"
       ],
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Cat_03.jpg/500px-Cat_03.jpg",
+      "thumbnail": "/images/branches/dongda3.jpg",
       "rating": 4.6,
       "reviewCount": 218,
       "isActive": true,
@@ -506,10 +506,10 @@
       "serviceIds": ["1","2","3","4","7","10","12","13","15"],
       "employeeIds": ["8","9","10"],
       "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Kittyply_edit1.jpg/500px-Kittyply_edit1.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Grooming_Poodle.jpg/500px-Grooming_Poodle.jpg"
+        "/images/branches/tayho1.jpg",
+        "/images/branches/tayho2.jpg"
       ],
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Kittyply_edit1.jpg/500px-Kittyply_edit1.jpg",
+      "thumbnail": "/images/branches/tayho3.jpg",
       "rating": 4.9,
       "reviewCount": 187,
       "isActive": true,
@@ -532,10 +532,10 @@
       "serviceIds": ["1","2","3","4","5","6","9","12","15"],
       "employeeIds": ["11","12"],
       "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Collage_of_Nine_Dogs.jpg/500px-Collage_of_Nine_Dogs.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Cat_poster_1.jpg/500px-Cat_poster_1.jpg"
+        "/images/branches/hoangmai1.jpg",
+        "/images/branches/hoangmai2.jpg"
       ],
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Collage_of_Nine_Dogs.jpg/500px-Collage_of_Nine_Dogs.jpg",
+      "thumbnail": "/images/branches/hoangmai3.jpg",
       "rating": 4.5,
       "reviewCount": 143,
       "isActive": true,
@@ -558,10 +558,10 @@
       "serviceIds": ["1","2","5","6","8","9","12","14","15"],
       "employeeIds": ["13","14","15"],
       "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Dog_Breeds.jpg/500px-Dog_Breeds.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/YellowLabradorLooking_new.jpg/500px-YellowLabradorLooking_new.jpg"
+        "/images/branches/longbien1.jpg",
+        "/images/branches/longbien2.jpg"
       ],
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Dog_Breeds.jpg/500px-Dog_Breeds.jpg",
+      "thumbnail": "/images/branches/longbien3.jpg",
       "rating": 4.7,
       "reviewCount": 96,
       "isActive": true,
@@ -584,10 +584,10 @@
       "serviceIds": ["1","2","3","4","5","6","7","9","10","11","12","13","15"],
       "employeeIds": ["16","17","18"],
       "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Cat_November_2010-1a.jpg/500px-Cat_November_2010-1a.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Grooming_Poodle.jpg/500px-Grooming_Poodle.jpg"
+        "/images/branches/thanhxuan1.jpg",
+        "/images/branches/thanhxuan2.jpg"
       ],
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Cat_November_2010-1a.jpg/500px-Cat_November_2010-1a.jpg",
+      "thumbnail": "/images/branches/thanhxuan3.jpg",
       "rating": 4.7,
       "reviewCount": 58,
       "isActive": true,

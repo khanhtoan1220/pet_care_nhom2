@@ -41,7 +41,8 @@ function FeaturedBranches() {
         <div className="text-center mb-4">
           <h3 className="fw-bold">🏥 Hệ thống cơ sở PetCare</h3>
           <p className="text-muted">
-            Không gian hiện đại, trang thiết bị tiên tiến sẵn sàng phục vụ thú cưng
+            Không gian hiện đại, trang thiết bị tiên tiến sẵn sàng phục vụ thú
+            cưng
           </p>
         </div>
 
@@ -67,9 +68,7 @@ function FeaturedBranches() {
                 <div style={{ height: "200px", overflow: "hidden" }}>
                   <Card.Img
                     variant="top"
-                    src={
-                      item.image 
-                    }
+                    src={item.thumbnail}
                     className="w-100 h-100"
                     style={{ objectFit: "cover" }}
                   />
@@ -101,7 +100,7 @@ function FeaturedBranches() {
 
                     {/* Giờ mở cửa */}
                     <Card.Text className="text-muted small mb-3">
-                      ⏰ {item.openHours || "08:00 - 20:00 hàng ngày"}
+                      ⏰ {item.openingHours?.monday || "08:00 - 20:00 hàng ngày"}
                     </Card.Text>
                   </div>
 
